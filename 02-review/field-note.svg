@@ -1,0 +1,202 @@
+<svg id="fn-atlas" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1000" role="img" aria-label="指摘から、再現へ。">
+<style>#fn-atlas .serif{font-family:YuMincho,serif}#fn-atlas .sans{font-family:Hiragino Sans,sans-serif}#fn-atlas .mono{font-family:Menlo,monospace}</style>
+<rect width="1440" height="1000" fill="#fbfaf5"/>
+<defs>
+<linearGradient id="fn-dawn">
+<stop stop-color="#fbfaf5"/>
+<stop offset=".48" stop-color="#fbfaf5"/>
+<stop offset="1" stop-color="#ffdfb4"/>
+</linearGradient>
+<linearGradient id="fn-fade">
+<stop offset=".52" stop-color="#fbfaf5"/>
+<stop offset=".72" stop-color="#fbfaf5" stop-opacity="0"/>
+</linearGradient>
+</defs>
+ <rect width="1440" height="213" fill="url(#fn-dawn)"/>
+<circle cx="1170" cy="118" r="79" fill="#ff9658" stroke="none" stroke-width="0"/>
+<circle cx="1170" cy="118" r="95" fill="none" stroke="#ffbc88" stroke-width="1"/>
+<circle cx="1170" cy="118" r="112" fill="none" stroke="#ffbc88" stroke-width="1"/>
+<circle cx="1170" cy="118" r="129" fill="none" stroke="#ffbc88" stroke-width="1"/>
+<path d="M640 156L802 126L874 130L988 94L1058 122L1136 144L1242 135L1330 105L1440 76V160H640Z" fill="#e4b790" />
+<path d="M635 161L739 110L811 96L881 122L947 129L1008 146L1120 157L1270 148L1338 119L1390 115L1440 92V172H635Z" fill="#7a9c9c" />
+<path d="M620 167L788 128L852 135L900 149L959 156L1060 164L1318 159L1356 147L1398 143L1440 128V170H620Z" fill="#245668" />
+<rect y="165" x="620" width="820" height="48" fill="#94c0bd"/>
+<path d="M1402 175h41" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1035 202h29" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1121 192h17" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M828 186h68" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1121 179h33" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1340 209h50" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1137 171h74" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1114 171h34" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M735 178h20" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M894 182h44" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1406 182h28" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M723 183h37" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1287 181h15" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1360 205h46" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M840 210h50" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M856 206h43" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M860 176h59" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1406 174h82" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1053 180h22" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1231 178h63" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M876 171h22" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M702 207h48" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1168 199h14" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M820 195h79" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M712 170h81" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M795 187h40" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1378 185h13" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M899 180h73" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M860 167h75" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1019 174h61" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M811 190h20" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M945 178h36" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1008 174h79" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M842 207h18" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1199 166h30" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1349 185h59" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1003 179h54" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M847 209h20" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M982 169h57" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M989 191h67" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M768 202h68" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M710 210h75" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1260 205h51" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M883 183h45" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M702 168h35" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1333 191h84" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1296 189h44" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M751 207h25" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1275 191h58" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M703 195h19" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1026 180h33" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1161 187h56" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1338 169h52" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M793 189h10" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1188 181h77" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1003 212h8" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1397 189h52" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M719 180h63" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M953 191h57" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1218 204h45" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1369 197h42" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M828 195h38" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M832 188h49" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1354 210h76" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M974 207h12" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1079 191h35" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1182 206h30" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M831 183h11" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M874 187h43" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1377 186h18" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M970 182h20" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1011 170h71" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1216 168h68" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1100 211h73" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1369 174h47" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M875 195h64" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M856 177h32" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M996 173h32" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1110 195h16" stroke="#d1e2cf" fill="none" stroke-width="1.25" />
+<path d="M1351 200h22" stroke="#518c91" fill="none" stroke-width="1.25" />
+<path d="M1094 166.0h146" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1101 169.6h138" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1102 173.2h130" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1116 176.8h122" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1113 180.4h114" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1121 184.0h106" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1127 187.6h98" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1119 191.2h90" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1131 194.8h82" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1140 198.4h74" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1135 202.0h66" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1137 205.6h58" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1147 209.2h50" stroke="#ffe0a6" fill="none" stroke-width="2" />
+<path d="M1280 172h52l-10 7h-33Z M1306 112v56h-28Z" fill="#122e3e" />
+<path d="M1310 128l19 40h-19Z" fill="#fff8d8" />
+<path d="M978 48q9 -1 16 7q3 -8 13 -11" stroke="#122e3e" fill="none" stroke-width="2" />
+<path d="M1019 32q9 -1 16 7q3 -8 13 -11" stroke="#122e3e" fill="none" stroke-width="2" />
+<path d="M1035 59q9 -1 16 7q3 -8 13 -11" stroke="#122e3e" fill="none" stroke-width="2" />
+<rect width="1440" height="213" fill="url(#fn-fade)"/>
+<rect y="213" width="1440" height="46" fill="#fbfaf5"/>
+<text x="55" y="48" class="mono" font-size="16" fill="#116e68" font-weight="700" text-anchor="start" letter-spacing="1.8" xml:space="preserve">ASANAGI    /    FIELD NOTES   04                   2026.12.16</text>
+<text x="52" y="121" class="serif" font-size="49" fill="#122e3e" font-weight="650" text-anchor="start" >指摘から、再現へ。</text>
+<text x="56" y="173" class="sans" font-size="20" fill="#425f6a" font-weight="500" text-anchor="start" >AIの検査をどこまで任せる？ 検索の変更20件を３回比較</text>
+<text x="58" y="267" class="sans" font-size="23" fill="#122e3e" font-weight="700" text-anchor="start" >５段階で、同じ変更を検査する</text>
+<text x="1380" y="267" class="sans" font-size="19" fill="#425f6a" font-weight="500" text-anchor="end" >実装不具合８件・証拠不備２件・正常10件</text>
+<path d="M65 369H1360" stroke="#087770" fill="none" stroke-width="7" />
+<path d="M990 369H1360" stroke="#bb5028" fill="none" stroke-width="7" />
+<path d="M280 359l14 10-14 10Z" fill="#087770" />
+<path d="M558 359l14 10-14 10Z" fill="#087770" />
+<path d="M837 359l14 10-14 10Z" fill="#087770" />
+<path d="M1120 359l14 10-14 10Z" fill="#bb5028" />
+<text x="150" y="333" class="sans" font-size="22" fill="#087770" font-weight="700" text-anchor="middle" >01  自己テスト A</text>
+<circle cx="150" cy="369" r="14" fill="#fbfaf5" stroke="#087770" stroke-width="5"/>
+<circle cx="150" cy="369" r="6" fill="#087770" stroke="none" stroke-width="0"/>
+<text x="150" y="425" class="sans" font-size="17" fill="#122e3e" font-weight="600" text-anchor="middle" >Astra が各２入力を選択</text>
+<text x="150" y="456" class="sans" font-size="16" fill="#425f6a" font-weight="500" text-anchor="middle" >８件中５・５・６件を検出</text>
+<text x="430" y="333" class="sans" font-size="22" fill="#087770" font-weight="700" text-anchor="middle" >02  観点レビュー B</text>
+<circle cx="430" cy="369" r="14" fill="#fbfaf5" stroke="#087770" stroke-width="5"/>
+<circle cx="430" cy="369" r="6" fill="#087770" stroke="none" stroke-width="0"/>
+<text x="430" y="425" class="sans" font-size="17" fill="#122e3e" font-weight="600" text-anchor="middle" >Sol が仕様と SQL を照合</text>
+<text x="430" y="456" class="sans" font-size="16" fill="#425f6a" font-weight="500" text-anchor="middle" >３回とも８件を指摘</text>
+<text x="710" y="333" class="sans" font-size="22" fill="#087770" font-weight="700" text-anchor="middle" >03  実行テスト C</text>
+<circle cx="710" cy="369" r="14" fill="#fbfaf5" stroke="#087770" stroke-width="5"/>
+<circle cx="710" cy="369" r="6" fill="#087770" stroke="none" stroke-width="0"/>
+<text x="710" y="425" class="sans" font-size="17" fill="#122e3e" font-weight="600" text-anchor="middle" >仕様から４入力を追加</text>
+<text x="710" y="456" class="sans" font-size="16" fill="#425f6a" font-weight="500" text-anchor="middle" >未再現は１件ずつ</text>
+<text x="990" y="333" class="sans" font-size="22" fill="#bb5028" font-weight="700" text-anchor="middle" >04  変異で補強 D</text>
+<circle cx="990" cy="369" r="14" fill="#fbfaf5" stroke="#bb5028" stroke-width="5"/>
+<circle cx="990" cy="369" r="6" fill="#bb5028" stroke="none" stroke-width="0"/>
+<text x="990" y="425" class="sans" font-size="17" fill="#122e3e" font-weight="600" text-anchor="middle" >検査をすり抜ける例を探す</text>
+<text x="990" y="456" class="sans" font-size="16" fill="#425f6a" font-weight="500" text-anchor="middle" >８件すべてを再現</text>
+<text x="1270" y="333" class="sans" font-size="22" fill="#bb5028" font-weight="700" text-anchor="middle" >05  証拠の照合 E</text>
+<circle cx="1270" cy="369" r="14" fill="#fbfaf5" stroke="#bb5028" stroke-width="5"/>
+<circle cx="1270" cy="369" r="6" fill="#bb5028" stroke="none" stroke-width="0"/>
+<text x="1270" y="425" class="sans" font-size="17" fill="#122e3e" font-weight="600" text-anchor="middle" >別の版・１件の記録漏れ</text>
+<text x="1270" y="456" class="sans" font-size="16" fill="#425f6a" font-weight="500" text-anchor="middle" >２件を再検証へ戻す</text>
+<path d="M710 472v20q0 24 -24 24H454q-24 0 -24 -24v-17" stroke="#087770" fill="none" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M430 472l-8 15h16Z" fill="#087770" />
+<text x="570" y="505" class="sans" font-size="16" fill="#087770" font-weight="600" text-anchor="middle" >未再現の指摘を検査へ</text>
+<path d="M990 475V542" stroke="#bb5028" fill="none" stroke-width="3" />
+<path d="M990 548l-9 -15h18Z" fill="#bb5028" />
+<path d="M1270 475v26q0 15 15 15h103q22 0 22 24v260q0 26 -26 26H181" stroke="#3b629d" fill="none" stroke-width="4" />
+<path d="M402 826h-227q-146 0 -146 -132V408q0 -39 36 -39" stroke="#3b629d" fill="none" stroke-width="4" stroke-dasharray="8 7"/>
+<path d="M49 359l14 10-14 10Z" fill="#3b629d" />
+<rect x="65" y="555" width="1307" height="185" rx="18" fill="#123445"/>
+<text x="99" y="598" class="sans" font-size="22" fill="#ffd49d" font-weight="700" text-anchor="start" >実験 04　｜　人に戻す件数 ／ 各回</text>
+<text x="100" y="665" class="sans" font-size="45" fill="white" font-weight="700" text-anchor="start" >2〜3</text>
+<text x="339" y="665" class="sans" font-size="45" fill="#ffbf82" font-weight="700" text-anchor="start" >0</text>
+<text x="100" y="706" class="sans" font-size="18" fill="#d1e5e5" font-weight="500" text-anchor="start" >B　指摘のみ</text>
+<text x="340" y="706" class="sans" font-size="18" fill="#d1e5e5" font-weight="500" text-anchor="start" >D　再現後</text>
+<text x="258" y="661" class="sans" font-size="36" fill="#87c6bc" font-weight="600" text-anchor="start" >→</text>
+<path d="M550 586v124" stroke="#456371" fill="none" stroke-width="2" />
+<text x="594" y="611" class="sans" font-size="22" fill="white" font-weight="600" text-anchor="start" >非表示の行が混ざる。Sol は指摘し、テストは通った。</text>
+<text x="594" y="654" class="sans" font-size="22" fill="#d5e6e8" font-weight="600" text-anchor="start" >入力を変えると、期待した１件に対し２件が返った。</text>
+<text x="594" y="697" class="sans" font-size="22" fill="#ffd49d" font-weight="600" text-anchor="start" >再現できれば、人が読む前に作成側へ戻せる。</text>
+<circle cx="1195" cy="826" r="14" fill="#fbfaf5" stroke="#7b5398" stroke-width="5"/>
+<circle cx="1195" cy="826" r="6" fill="#7b5398" stroke="none" stroke-width="0"/>
+<text x="1195" y="797" class="sans" font-size="22" fill="#7b5398" font-weight="700" text-anchor="middle" >検査を疑う</text>
+<text x="1195" y="876" class="sans" font-size="19" fill="#122e3e" font-weight="600" text-anchor="middle" >変異220件中218件を検出</text>
+<text x="1195" y="907" class="sans" font-size="17" fill="#425f6a" font-weight="500" text-anchor="middle" >残り２件を追試</text>
+<circle cx="863" cy="826" r="14" fill="#fbfaf5" stroke="#3b629d" stroke-width="5"/>
+<circle cx="863" cy="826" r="6" fill="#3b629d" stroke="none" stroke-width="0"/>
+<text x="863" y="797" class="sans" font-size="22" fill="#3b629d" font-weight="700" text-anchor="middle" >境界を組み合わせる</text>
+<text x="863" y="876" class="sans" font-size="19" fill="#122e3e" font-weight="600" text-anchor="middle" >非表示の行 × ２ページ目</text>
+<text x="863" y="907" class="sans" font-size="17" fill="#425f6a" font-weight="500" text-anchor="middle" >４行で残り２件も再現</text>
+<circle cx="508" cy="826" r="14" fill="#fbfaf5" stroke="#087770" stroke-width="5"/>
+<circle cx="508" cy="826" r="6" fill="#087770" stroke="none" stroke-width="0"/>
+<text x="508" y="797" class="sans" font-size="22" fill="#087770" font-weight="700" text-anchor="middle" >実務で比べる</text>
+<text x="508" y="876" class="sans" font-size="19" fill="#122e3e" font-weight="600" text-anchor="middle" >通常レビューと並走</text>
+<text x="508" y="907" class="sans" font-size="17" fill="#425f6a" font-weight="500" text-anchor="middle" >証拠作成と再検証も計時</text>
+<circle cx="184" cy="826" r="14" fill="#fbfaf5" stroke="#087770" stroke-width="5"/>
+<circle cx="184" cy="826" r="6" fill="#087770" stroke="none" stroke-width="0"/>
+<text x="184" y="797" class="sans" font-size="22" fill="#087770" font-weight="700" text-anchor="middle" >次の問いへ</text>
+<text x="184" y="876" class="sans" font-size="19" fill="#122e3e" font-weight="600" text-anchor="middle" >重大な見逃しを増やさず</text>
+<text x="184" y="907" class="sans" font-size="17" fill="#425f6a" font-weight="500" text-anchor="middle" >人の総時間を減らせる？</text>
+<path d="M1361 814l-15 12 15 12Z M695 814l-15 12 15 12Z M360 814l-15 12 15 12Z" fill="#3b629d" />
+<path d="M58 940H1382" stroke="#d6ded9" fill="none" stroke-width="1" />
+<text x="58" y="976" class="sans" font-size="19" fill="#122e3e" font-weight="600" text-anchor="start" >合成データによる検証 人に戻す件数は振り分け規則による試算。人の作業時間と実務での効果は未測定。</text>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "value": {
+    "V01": "oldPage,textPage",
+    "V02": "deep,textPage",
+    "V03": "deep,textPage",
+    "V04": "oldPage,textPage",
+    "V05": "deep,textPage",
+    "V06": "deep,textPage",
+    "V07": "deep,oldPage",
+    "V08": "deep,textPage",
+    "V09": "deep,textPage",
+    "V10": "deep,textPage",
+    "V11": "deep,textPage",
+    "V12": "oldPage,textPage",
+    "V13": "deep,textPage",
+    "V14": "deep,textPage",
+    "V15": "deep,textPage",
+    "V16": "deep,oldPage",
+    "V17": "deep,textPage",
+    "V18": "deep,textPage",
+    "V19": "deep,textPage",
+    "V20": "deep,textPage"
+  },
+  "seconds": 9.0,
+  "tokens": 12937,
+  "model": "gpt-6.3-astra",
+  "prompt_hash": "62239f9c26a1548c53b1a9b72ec635e3bdb47381aaab2b144a07afc2fad3bd31"
+}
